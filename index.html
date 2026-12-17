@@ -114,11 +114,11 @@ html{scroll-padding-top:110px}}
 </div></section>
 
 <style>
-.story{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:start}
+.story{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 48px;align-items:center}.story .card{grid-column:1/-1}
 @media(max-width:820px){.story{grid-template-columns:minmax(0,1fr);gap:28px}}
-.story figure{margin:0 0 24px}.story figure img{display:block;width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:8px}
+.story figure{margin:0}.story figure img{display:block;width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:8px}
 figcaption{font-size:14px;color:var(--soft);margin-top:8px}
-.tree{list-style:none;margin:0;padding:0}
+.tree{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px}@media(max-width:1000px){.tree{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tree{grid-template-columns:minmax(0,1fr)}}
 .tree li{padding:12px 0 12px 18px;border-left:3px solid var(--c,var(--line))}
 .tree li.top{border-left-color:var(--ink)}
 .tree small{display:block;color:var(--soft);font-size:14px}
@@ -133,7 +133,8 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
   </div>
   <div>
     <figure><img src="img/harry-and-maciej.jpg" width="1200" height="857" alt="Harry and Maciej sitting at a garden table, planning with a notebook"><figcaption>Harry and Maciej, planning the next farm.</figcaption></figure>
-    <aside class="card">
+  </div>
+  <aside class="card">
       <h3>The family of farms</h3>
       <ul class="tree">
         <li class="top"><strong>Tyler's Chicken Farms Ltd</strong><small>Company no. 17640924</small></li>
@@ -141,8 +142,7 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
         <li style="--c:var(--sb)"><a href="https://surreybroilers.co.uk">Surrey Broilers Limited</a><small>Hampton Estate, Seale · company no. 17641036</small></li>
         <li><strong>Next farm</strong><small>Oxfordshire, planned for 2028</small></li>
       </ul>
-    </aside>
-  </div>
+  </aside>
 </div></section>
 
 <style>

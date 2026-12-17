@@ -116,7 +116,7 @@ html{scroll-padding-top:110px}}
 <style>
 .story{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 48px;align-items:center}.story .card{grid-column:1/-1}
 @media(max-width:820px){.story{grid-template-columns:minmax(0,1fr);gap:28px}}
-.story figure{margin:0}.story figure img{display:block;width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:8px}
+.story figure{margin:0}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:480px}.duo img{display:block;width:100%;height:auto;aspect-ratio:9/10;object-fit:cover;border-radius:8px}.duo figcaption{grid-column:1/-1;margin-top:0}
 figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .tree{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px}@media(max-width:1000px){.tree{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tree{grid-template-columns:minmax(0,1fr)}}
 .tree li{padding:12px 0 12px 18px;border-left:3px solid var(--c,var(--line))}
@@ -132,7 +132,7 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
     <p>Berkshire Broilers grew up on those same fields. Surrey Broilers, at Hampton Estate, is the next, and Tyler's Chicken Farms is the company that brings them together and will open the farms that follow.</p>
   </div>
   <div>
-    <figure><img src="img/harry-and-maciej.jpg" width="1200" height="857" alt="Harry and Maciej sitting at a garden table, planning with a notebook"><figcaption>Harry and Maciej, planning the next farm.</figcaption></figure>
+    <figure class="duo"><img src="img/tyler-with-hen.jpg" width="283" height="317" alt="Tyler smiling and holding a brown hen in both arms"><img src="img/tyler-with-goats.jpg" width="281" height="316" alt="Tyler smiling on the grass among goats and chickens at the farm"><figcaption>Tyler with the animals he loved.</figcaption></figure>
   </div>
   <aside class="card">
       <h3>The family of farms</h3>
@@ -192,18 +192,23 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 </div></section>
 
 <style>
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:28px}
+.crew{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 48px;align-items:center}@media(max-width:820px){.crew{grid-template-columns:minmax(0,1fr)}}
+.crew figure{margin:0}.crew img{display:block;width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:8px}
+.team{display:grid;gap:22px;margin-top:24px}
 .team div{border-top:3px solid var(--g);padding-top:14px}
 .team b{display:block;font:600 20px "Roboto Slab",Georgia,serif;color:var(--g)}
 .team p{margin:4px 0 0;font-size:16px;color:var(--soft)}
 </style>
-<section class="sec"><div class="w">
+<section class="sec"><div class="w crew">
+  <div>
   <h2>Who runs Tyler's</h2>
   <div class="team">
     <div><b>Harry Hatfield</b><p>Managing Director</p></div>
     <div><b>Maciej Rudz</b><p>Technical Director</p></div>
     <div><b>Chris Davies</b><p>Finance Director</p></div>
   </div>
+  </div>
+  <figure><img src="img/harry-and-maciej.jpg" width="1200" height="857" alt="Harry and Maciej sitting at a garden table, planning with a notebook"><figcaption>Harry and Maciej, planning the next farm.</figcaption></figure>
 </div></section>
 
 <style>

@@ -44,7 +44,8 @@ No build step. Plain HTML and CSS, with one Google Fonts stylesheet (Roboto Slab
 - [ ] Confirm the info@tylerschickenfarms.co.uk mailbox exists (earlier test emails bounced)
 - [ ] Confirm the registered office (currently 24 Burford Court, Rances Lane, Wokingham RG40 2LJ, the same as Surrey Broilers)
 - [ ] Confirm harry@tylerschickenfarms.co.uk works before using the email signature
-- [ ] Add a favicon (use `img/hen.svg`) and an Open Graph image
+- [x] Favicon (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`)
+- [ ] Add an Open Graph image (`icon-512.png` can stand in)
 - [ ] Add privacy policy and terms pages
 - [ ] Update the "next farm" line once the 2028 site is confirmed
 
